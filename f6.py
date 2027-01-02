@@ -1,0 +1,1 @@
+print("this is the f6 file to show stash")
